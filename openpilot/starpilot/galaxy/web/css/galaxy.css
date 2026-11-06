@@ -757,9 +757,9 @@
   .gx-appbar .gx-appbar__back:active,
   .gx-appbar .gx-theme-toggle:active,
   .gx-appbar .gx-appbar__menu:active { transform: scale(0.92); }
-  .gx-brand { display: block; width: 28px; height: 28px; flex: none; background: currentColor; mask: url("../assets/starpilot-logo.svg") center / contain no-repeat; }
+  .gx-brand { display: block; width: 23px; height: 28px; flex: none; background: currentColor; mask: url("../assets/starpilot-logo.svg") center / contain no-repeat; }
   [data-theme="light"] .gx-brand { color: #6f42a6; }
-  .gx-drawer__header .gx-brand { width: 44px; height: 44px; }
+  .gx-drawer__header .gx-brand { width: 36px; height: 44px; }
   .gx-search {
     background: var(--surface-container);
     border: 1px solid var(--glass-border);
