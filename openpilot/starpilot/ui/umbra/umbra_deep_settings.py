@@ -54,7 +54,7 @@ class SectionSpread(Widget):
           if step is None:
             self.paint_entry(r, title, c)
           else:
-            rl.draw_rectangle_rounded(r, 0.45, 8, PRESSED if c.is_pressed else (rl.Color(52, 43, 77, 255) if c.enabled else LOW))
+            rl.draw_rectangle_rounded(r, 0.45, 8, PRESSED if c.is_pressed else (rl.Color(60, 32, 42, 255) if c.enabled else LOW))
             cx, cy = int(r.x + r.width / 2), int(r.y + r.height / 2)
             ink = ICON_PURPLE if c.enabled else MUTED
             rl.draw_rectangle(cx - 8, cy - 2, 16, 4, ink)

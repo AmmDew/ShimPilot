@@ -14,18 +14,18 @@ if TYPE_CHECKING:
   from openpilot.starpilot.ui.home import HomeView
 
 INK = rl.Color(245, 241, 255, 255)
-MUTED = rl.Color(180, 173, 194, 255)
-LILAC = rl.Color(201, 174, 255, 255)
+MUTED = rl.Color(196, 174, 176, 255)
+LILAC = rl.Color(224, 162, 175, 255)
 TEAL = rl.Color(117, 225, 204, 255)
-LINE = rl.Color(73, 54, 90, 255)
+LINE = rl.Color(88, 32, 44, 255)
 ALERT = rl.Color(255, 115, 125, 255)
 AMBER = rl.Color(255, 190, 109, 255)
-PANEL = rl.Color(17, 13, 22, 255)
+PANEL = rl.Color(20, 8, 12, 255)
 
 
 def _panel(rect, primary=False):
-  rl.draw_rectangle_rounded(rect, 0.42, 12, rl.Color(28, 19, 40, 255) if primary else PANEL)
-  outside_rounded_border(rect, 0.42, 12, 2, rl.Color(115, 82, 160, 255) if primary else LINE)
+  rl.draw_rectangle_rounded(rect, 0.42, 12, rl.Color(32, 10, 14, 255) if primary else PANEL)
+  outside_rounded_border(rect, 0.42, 12, 2, rl.Color(143, 29, 56, 255) if primary else LINE)
 
 
 def _rect(action):

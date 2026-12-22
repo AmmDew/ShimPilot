@@ -6,12 +6,12 @@ from PIL import Image, ImageDraw, ImageFont
 from .menu_theme import rl, skin
 
 STOPS = (0, 0.25, 0.45, 0.5, 0.55, 0.75, 1)
-POLARIS = ('b77aff', 'a494ff', '38cfff', 'f0eaff', '38cfff', 'a494ff', 'b77aff')
+POLARIS = ('b23a54', 'c2506b', '38cfff', 'f0eaff', '38cfff', 'c2506b', 'b23a54')
 CHRONOS = ('ffc977', 'ff9e52', 'ffce71', 'fff4bc', 'ffce71', 'ff9e52', 'ffc977')
 NAV = ('2be3a4', '3fe0d0', '7df0ff', 'eafffb', '7df0ff', '3fe0d0', '2be3a4')
 PALETTES = {'polaris': POLARIS, 'chronos': CHRONOS, 'nav': NAV}
 BADGES = {
-  'polaris': ('StarPilot Custom', 'c4b5fd', 154, (139, 92, 246, 24), (167, 139, 250, 112)),
+  'polaris': ('StarPilot Custom', 'e0a2af', 154, (139, 92, 246, 24), (167, 139, 250, 112)),
   'chronos': ('Chubbs Custom', 'ffd28e', 152, (247, 130, 24, 28), (255, 174, 91, 119)),
   'nav': ('Navigation Aware', '8ff0d0', 168, (20, 184, 166, 28), (45, 212, 191, 117)),
 }
