@@ -93,7 +93,7 @@ def install():
           y,
           17,
           FontWeight.MEDIUM,
-          rl.Color(196, 181, 253, 255) if polaris else rl.Color(255, 210, 142, 255),
+          rl.Color(224, 162, 175, 255) if polaris else rl.Color(255, 210, 142, 255),
         )
 
     item._render = choice

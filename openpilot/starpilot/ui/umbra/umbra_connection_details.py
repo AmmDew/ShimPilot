@@ -146,7 +146,7 @@ def install():
             rl.draw_line_ex(rl.Vector2(x, y), rl.Vector2(x + (1 - 2 * dx) * 19, y), 3, SECONDARY)
             rl.draw_line_ex(rl.Vector2(x, y), rl.Vector2(x, y + (1 - 2 * dy) * 19), 3, SECONDARY)
         text = 'not an LPA code' if rl.get_time() < self._invalid_code_until else 'hold QR code to camera'
-        rl.draw_rectangle_rounded(rl.Rectangle(rect.x + 63, rect.y + rect.height - 61, rect.width - 126, 45), 0.55, 8, rl.Color(15, 13, 26, 235))
+        rl.draw_rectangle_rounded(rl.Rectangle(rect.x + 63, rect.y + rect.height - 61, rect.width - 126, 45), 0.55, 8, rl.Color(16, 8, 10, 235))
         title(tr(text), rect.x + 80, rect.y + rect.height - 51, rect.width - 160, 33, 23, INK)
     finally:
       rl.end_scissor_mode()

@@ -153,7 +153,7 @@ def esim_pages():
       action.set_parent_rect(b._parent_rect)
 
       def button(rr, child=action, name=label):
-        rl.draw_rectangle_rounded(rr, 0.45, 8, LOW if not child.is_pressed else rl.Color(47, 37, 68, 255))
+        rl.draw_rectangle_rounded(rr, 0.45, 8, LOW if not child.is_pressed else rl.Color(56, 28, 38, 255))
         tint = MUTED if not child.enabled else rl.Color(255, 169, 168, 255) if name == 'Delete' else INK
         text(name, rr.x + 13, rr.y + 15, 20, tint, FontWeight.MEDIUM)
 

@@ -112,7 +112,7 @@ class Scene(Widget):
           detail.set_click_callback(show_detail)
 
           def info(rr, b=detail):
-            rl.draw_rectangle_rounded(rr, 0.27, 8, LOW if not b.is_pressed else rl.Color(40, 32, 56, 255))
+            rl.draw_rectangle_rounded(rr, 0.27, 8, LOW if not b.is_pressed else rl.Color(50, 26, 34, 255))
             text('Details', rr.x + 15, rr.y + 13, 20, SECONDARY)
             x, y = rr.x + rr.width - 22, rr.y + rr.height / 2
             for dy in (-5, 5):

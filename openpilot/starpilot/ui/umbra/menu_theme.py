@@ -2,14 +2,14 @@
 
 from openpilot.starpilot.ui.raylib import rl
 
-ICON_PURPLE = rl.Color(201, 174, 255, 255)
-PRIMARY = rl.Color(157, 114, 255, 255)
+ICON_PURPLE = rl.Color(224, 162, 175, 255)
+PRIMARY = rl.Color(178, 58, 84, 255)
 SECONDARY = rl.Color(77, 232, 232, 255)
 INK = rl.Color(243, 242, 248, 255)
-MUTED = rl.Color(157, 155, 184, 255)
-SURFACE = rl.Color(26, 21, 46, 255)
-LOW = rl.Color(18, 15, 32, 255)
-PRESSED = rl.Color(36, 30, 62, 255)
+MUTED = rl.Color(196, 164, 167, 255)
+SURFACE = rl.Color(34, 14, 20, 255)
+LOW = rl.Color(23, 7, 9, 255)
+PRESSED = rl.Color(46, 26, 32, 255)
 
 from functools import lru_cache
 from collections import OrderedDict
@@ -76,7 +76,7 @@ def page_lines(rect, count, offset):
 
 
 def progress_bar(track, percent, phase):
-  rl.draw_rectangle_rounded(track, 1, 8, rl.Color(65, 56, 83, 255))
+  rl.draw_rectangle_rounded(track, 1, 8, rl.Color(90, 44, 56, 255))
   width = track.width * (0.35 if percent is None else max(0, min(100, percent)) / 100)
   if width < 1:
     return

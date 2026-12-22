@@ -177,13 +177,13 @@ class PairedConnectDialog(Widget):
     if not self._show_details:
       return
     close = rl.Rectangle(rect.x + 50, rect.y + 50, 120, 120)
-    rl.draw_rectangle_rounded(close, .25, 12, rl.Color(201, 174, 255, 255))
+    rl.draw_rectangle_rounded(close, .25, 12, rl.Color(224, 162, 175, 255))
     self._close_btn.render(close)
     title = tr("Comma Connect") if active_provider().name == "comma" else active_provider().label
     gui_label(rl.Rectangle(rect.x + 205, rect.y + 60, rect.width - 270, 100), title, 64,
               font_weight=FontWeight.BOLD)
     card = rl.Rectangle(rect.x + 80, rect.y + 210, min(1520, rect.width - 160), 335)
-    rl.draw_rectangle_rounded(card, .12, 12, rl.Color(24, 19, 36, 255))
+    rl.draw_rectangle_rounded(card, .12, 12, rl.Color(28, 10, 14, 255))
     self._info.render(rl.Rectangle(card.x + 28, card.y + 48, card.width - 56, card.height - 96))
 
 

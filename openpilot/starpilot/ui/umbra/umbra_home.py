@@ -7,9 +7,9 @@ from openpilot.system.ui.lib.application import gui_app
 from .umbra_motion import layers, END
 from .menu_theme import skin, SECONDARY, INK
 
-ICON_PURPLE = rl.Color(201, 174, 255, 255)
-BUILD_INK = rl.Color(185, 172, 207, 255)
-DIVIDER = rl.Color(76, 61, 94, 255)
+ICON_PURPLE = rl.Color(224, 162, 175, 255)
+BUILD_INK = rl.Color(207, 178, 182, 255)
+DIVIDER = rl.Color(92, 42, 52, 255)
 
 
 def drive_label(started, parked, effective):
