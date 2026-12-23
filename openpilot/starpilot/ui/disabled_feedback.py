@@ -96,8 +96,8 @@ def draw(app):
     return rl.Color(r, g, b, int(255 * fade))
   if not big:
     rl.draw_rectangle(0, 0, app.width, app.height, rl.Color(0, 0, 0, int(82 * fade)))
-  fill, accent = tint(26, 21, 46), tint(201, 174, 255)
-  rl.draw_rectangle_rounded(rl.Rectangle(x-2, y-2, width+4, height+4), .42, 16, tint(138, 108, 207))
+  fill, accent = tint(34, 14, 20), tint(224, 162, 175)
+  rl.draw_rectangle_rounded(rl.Rectangle(x-2, y-2, width+4, height+4), .42, 16, tint(178, 58, 84))
   rl.draw_rectangle_rounded(rl.Rectangle(x, y, width, height), .42, 16, fill)
   cx, cy = x + 36*k, y + height//2
   rl.draw_ring(rl.Vector2(cx, cy-4*k), 6*k, 9*k, 180, 360, 24, accent)

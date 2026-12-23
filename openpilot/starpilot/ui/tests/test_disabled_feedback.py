@@ -110,3 +110,36 @@ def test_reason_follows_restriction_and_notice_expires(page, monkeypatch):
   monkeypatch.setattr(feedback, "monotonic", lambda: stamp + 4)
   feedback.draw(gui_app)
   assert gui_app.disabled_notice is None
+
+
+@pytest.mark.parametrize("width", [536, 2160])
+def test_notice_uses_burgundy_roles_without_purple(monkeypatch, width):
+  page = SimpleNamespace(is_dismissing=False)
+  app = SimpleNamespace(
+    width=width, height=236 if width == 536 else 1080,
+    disabled_notice=(page, 0.0, "Wait for the download.", False),
+    mouse_events=[], font=lambda _: None, get_active_widget=lambda: page,
+  )
+  monkeypatch.setattr(feedback, "monotonic", lambda: 0.2)
+  monkeypatch.setattr(feedback, "_wrap", lambda *_: ["Wait for the download."])
+  drawings = {name: Mock() for name in (
+    "draw_rectangle", "draw_rectangle_rounded", "draw_ring", "draw_circle", "draw_text_ex",
+  )}
+  for name, drawing in drawings.items():
+    monkeypatch.setattr(feedback.rl, name, drawing)
+
+  feedback.draw(app)
+
+  rounded = drawings["draw_rectangle_rounded"].call_args_list
+  assert len(rounded) == 3
+  border, fill, lock_body = (call.args[-1] for call in rounded)
+  assert (border.r, border.g, border.b) == (178, 58, 84)
+  assert (fill.r, fill.g, fill.b) == (34, 14, 20)
+  assert (lock_body.r, lock_body.g, lock_body.b) == (224, 162, 175)
+  ring = drawings["draw_ring"].call_args.args[-1]
+  assert (ring.r, ring.g, ring.b) == (224, 162, 175)
+  text = drawings["draw_text_ex"].call_args.args[-1]
+  assert (text.r, text.g, text.b) == (243, 242, 248)
+  colors = {(call.args[-1].r, call.args[-1].g, call.args[-1].b)
+            for drawing in drawings.values() for call in drawing.call_args_list}
+  assert not colors & {(26, 21, 46), (138, 108, 207), (201, 174, 255)}
