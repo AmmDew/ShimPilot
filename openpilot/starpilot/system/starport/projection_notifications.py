@@ -170,7 +170,7 @@ class ToastPainter:
     h = height / scale
     surface(0, 3, NOTIFICATION_WIDTH, h, 30, (12, 13, 16, 72))
     surface(0, 0, NOTIFICATION_WIDTH, h, 30, (44, 45, 49, 255))
-    accent = (197, 193, 246, 255)
+    accent = (224, 179, 188, 255)
     fonts.draw(app, roles.MEDIUM, app_size, x + pad, y + 18 * scale, rl.Color(*accent))
     text_y = y + 54 * scale
     if sender:
